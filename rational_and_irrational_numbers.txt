@@ -1,0 +1,39 @@
+1.1 - Is 3.141592141592 a rational number? Explain your answer. (2 marks)
+No, it is an irrational number because it cannot be written as a fraction and the decimals are infinite and do not form a repeating pattern.
+
+1.2 - What is the result of 22/7 + 1/4 in fraction form? (2 marks)
+22/7 + 1/4
+22*4 + 7*1 / 7*4
+88 + 7 / 28
+= 95 / 28
+
+1.3 - What is the result of 3/5 + 1/2 in fraction form? (2 marks)
+3/5 + 1/2
+6 + 5 /10
+= 11/10
+
+1.4 - What is the result of 6/11 x 2/3 in fraction form? (2 marks)
+6/11 * 2/3
+12/33
+= 4/11
+
+1.5 - What is the result of 10/17 / 5/7 in fraction form? (2 marks)
+10/17 / 5/7
+10/17 * 7/5
+70/85
+= 14/17
+
+1.6 - Write the value of tau rounded to 4 decimals. (2 marks)
+tau = 6.2832
+
+1.7 - Prove the irrationality of square root(3). (3 marks)
+√3
+3 = p² / q² (fraction in it's lowest form)
+p² = 3q²
+
+let p = 3k
+(3k)² = 3q²
+9k² = 3q²
+q² = 3k²
+so q is divisible by 3
+therefore p and q are both divisible by 3, then p/q was not in it's lowest form and √3 is irrational.
